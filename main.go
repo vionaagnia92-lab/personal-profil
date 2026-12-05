@@ -38,7 +38,7 @@ func newProfile() Profile {
 	return Profile{
 		Name:     "viona agnia",
 		Role:     "Go Learner & Aspiring Backend Developer",
-		Initials: "RGP",
+		Initials: "VA",
 		About:    "Halo! Saya sedang belajar Go dan membangun project backend menggunakan Go.",
 
 		Skills: []string{
