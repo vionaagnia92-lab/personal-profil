@@ -35,7 +35,7 @@ type Profile struct {
 
 func newProfile() Profile {
 	return Profile{
-		Name:     "Rizqi Agung Permana",
+		Name:     "viona agnia",
 		Role:     "Go Learner & Aspiring Backend Developer",
 		Initials: "RGP",
 		About:    "Halo! Saya sedang belajar Go dan membangun project backend menggunakan Go.",
